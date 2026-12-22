@@ -1,0 +1,2 @@
+import{a as s}from"https://app.framerstatic.com/chunk-6ZUE4GRD.mjs";var n=new RegExp("\\p{Uppercase_Letter}{2,}|\\p{Uppercase_Letter}\\p{Lowercase_Letter}+|\\p{Lowercase_Letter}+|\\p{Uppercase_Letter}|\\d+","gu");function o(t){return t.match(n)?.map(e=>s(e)).join(" ")??t}function c(t){let r=t.match(n);return r?r.map((e,p)=>p===0?s(e):e===e.toUpperCase()?e:e.toLowerCase()).join(" "):t}export{o as a,c as b};
+//# sourceMappingURL=https://app.framerstatic.com/chunk-ZW375ATV.mjs.map

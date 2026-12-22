@@ -1,0 +1,1 @@
+export const getSnippets = () => ({}); export const snippetsSorting = {};

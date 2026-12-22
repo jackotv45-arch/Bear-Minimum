@@ -1,0 +1,11 @@
+{
+  "rewrites": [
+    { "source": "/flavours", "destination": "/flavours.html" },
+    { "source": "/flavours/caramel-latte", "destination": "/flavours/caramel-latte.html" },
+    { "source": "/flavours/chocolate-mocha", "destination": "/flavours/chocolate-mocha.html" },
+    { "source": "/flavours/iced-coffee", "destination": "/flavours/iced-coffee.html" },
+    { "source": "/flavours/peach-tea", "destination": "/flavours/peach-tea.html" },
+    { "source": "/flavours/raspberry-matcha", "destination": "/flavours/raspberry-matcha.html" },
+    { "source": "/flavours/sesame-coffee", "destination": "/flavours/sesame-coffee.html" }
+  ]
+}

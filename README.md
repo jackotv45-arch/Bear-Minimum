@@ -1,29 +1,34 @@
-# Bear Minimum — projet React
+# Bear Minimum
 
-Reconstruction à partir de l’archive Framer fournie. Les 17 pages, les médias, les polices et les modules d’animation compilés sont inclus. Le composant interactif des canettes utilise le moteur React/Framer d’origine.
+Site statique Bear Minimum reconstruit à partir de l’archive Framer fournie. Les 18 pages, les médias, les polices et les modules d’animation compilés sont inclus. Le composant interactif des canettes utilise le moteur React/Framer local.
 
-## Ouvrir le site
+Aucune dépendance Lovable n’est utilisée.
 
-Installer Node.js 20.19+ ou 22.12+, puis ouvrir un terminal dans ce dossier et lancer
+## Installer et développer
 
-    node serve.mjs
-
-Ouvrir http://127.0.0.1:4173. La version compilée est déjà dans dist. Le serveur utilise aussi les fichiers de public.
-
-## Développement
+Utiliser Node.js 20.19+ ou 22.12+, puis lancer :
 
     npm install
     npm run dev
 
-Pour produire une nouvelle version compilée, lancer npm run build, puis node serve.mjs.
+Le serveur de développement accepte les adresses propres comme `/shop`, `/cafe`, `/contact` et `/legal/privacy-policy`.
+
+## Produire et ouvrir la version compilée
+
+    npm run build
+    npm start
+
+Ouvrir http://127.0.0.1:4173. Le dossier `dist` est généré par la commande de build ; il n’est pas inclus dans le ZIP source.
+
+## Déployer sur Vercel
+
+Importer le dossier avec Vite comme framework et `npm run build` comme commande de build. Le dossier de sortie est `dist`. Le fichier `vercel.json` déclare les routes propres de toutes les pages, y compris `/shop`, et Vercel utilise automatiquement `404.html` pour les adresses inconnues.
 
 ## Organisation
 
-- src/main.jsx initialise React et charge le moteur Framer local.
+- `src/main.jsx` initialise React et charge le moteur Framer local.
 - Les fichiers HTML contiennent les pages et leurs styles initiaux.
-- public/_external contient les médias et les modules compilés récupérés dans l’archive.
-- dist contient la version compilée prête à servir.
+- `public/_external` contient les médias et les modules compilés récupérés dans l’archive.
+- `pages.json` liste toutes les entrées de build.
 
-Les liens vers les pages archivées chargent leur version locale. Les formulaires affichent un avis de démonstration et nécessitent un service d’envoi pour transmettre des données. Les liens externes restent externes. Certaines requêtes du système de contenu Framer échouent faute de données archivées, ce qui peut affecter des éléments dynamiques des fiches. Deux modules Framer absents de l’archive ont des remplacements locaux minimaux. Le code Framer d’origine est compilé, ses fichiers de conception éditables ne sont pas inclus.
-
-La fidélité visuelle de chaque interaction n’a pas été vérifiée sur tous les navigateurs et formats d’écran.
+Les formulaires affichent encore un avis de démonstration : aucun service d’envoi ni paiement n’était fourni dans l’archive. Les liens externes restent externes. Certaines requêtes du système de contenu Framer peuvent échouer faute de données archivées. Le code Framer d’origine est compilé ; ses fichiers de conception éditables ne sont pas inclus.

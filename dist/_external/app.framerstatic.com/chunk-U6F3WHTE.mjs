@@ -1,0 +1,2 @@
+import{cb as o,db as n}from"https://app.framerstatic.com/chunk-KFFBXEHC.mjs";function c(e){return[e.toolStore,e.scopeStore,e.chromeStore,e.overlayStore]}function p(e){if(e.chromeStore.mainView!==0&&e.chromeStore.mainView!==3)return;let r=e.scopeStore.active,t=e.overlayStore.editModeActive&&e.chromeStore.mainView===0;if(i(r))return t?"componentOverlayEditMode":"component"}function i(e){return o(e)||n(e)}export{c as a,p as b,i as c};
+//# sourceMappingURL=https://app.framerstatic.com/chunk-U6F3WHTE.mjs.map

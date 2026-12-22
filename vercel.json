@@ -67,6 +67,10 @@
     {
       "source": "/stockists",
       "destination": "/stockists.html"
+    },
+    {
+      "source": "/checkout",
+      "destination": "/checkout.html"
     }
   ]
 }

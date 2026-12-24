@@ -61,16 +61,32 @@
       "destination": "/our-story.html"
     },
     {
-      "source": "/start-here",
-      "destination": "/start-here.html"
-    },
-    {
       "source": "/stockists",
       "destination": "/stockists.html"
     },
     {
-      "source": "/checkout",
-      "destination": "/checkout.html"
+      "source": "/payment/iced-coffee",
+      "destination": "/payment/iced-coffee.html"
+    },
+    {
+      "source": "/payment/sesame-coffee",
+      "destination": "/payment/sesame-coffee.html"
+    },
+    {
+      "source": "/payment/raspberry-matcha",
+      "destination": "/payment/raspberry-matcha.html"
+    },
+    {
+      "source": "/payment/peach-tea",
+      "destination": "/payment/peach-tea.html"
+    },
+    {
+      "source": "/payment/chocolate-mocha",
+      "destination": "/payment/chocolate-mocha.html"
+    },
+    {
+      "source": "/payment/caramel-latte",
+      "destination": "/payment/caramel-latte.html"
     }
   ]
 }

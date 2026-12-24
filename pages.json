@@ -11,11 +11,15 @@
   "flavours/raspberry-matcha.html",
   "flavours/sesame-coffee.html",
   "shop.html",
-  "checkout.html",
   "index.html",
   "legal/privacy-policy.html",
   "legal/terms-of-sale.html",
   "our-story.html",
-  "start-here.html",
-  "stockists.html"
+  "stockists.html",
+  "payment/iced-coffee.html",
+  "payment/sesame-coffee.html",
+  "payment/raspberry-matcha.html",
+  "payment/peach-tea.html",
+  "payment/chocolate-mocha.html",
+  "payment/caramel-latte.html"
 ]

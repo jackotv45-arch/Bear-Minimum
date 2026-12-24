@@ -1,6 +1,7 @@
 import React, { useEffect } from 'react';
 import { createRoot } from 'react-dom/client';
 import pages from '../pages.json';
+import '../public/checkout/entry.js';
 
 function BearRuntime() {
   useEffect(() => {
@@ -30,7 +31,7 @@ function BearRuntime() {
         notice.setAttribute('role', 'status');
         form.appendChild(notice);
       }
-      notice.textContent = 'Preview only. Connect this form to your own submission service.';
+      notice.textContent = 'This form is not available yet.';
     };
     window.addEventListener('submit', onSubmit, true);
     window.addEventListener('click', onNavigate, true);

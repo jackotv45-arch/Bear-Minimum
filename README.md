@@ -31,4 +31,6 @@ Importer le dossier avec Vite comme framework et `npm run build` comme commande 
 - `public/_external` contient les médias et les modules compilés récupérés dans l’archive.
 - `pages.json` liste toutes les entrées de build.
 
-Les formulaires affichent encore un avis de démonstration : aucun service d’envoi ni paiement n’était fourni dans l’archive. Les liens externes restent externes. Certaines requêtes du système de contenu Framer peuvent échouer faute de données archivées. Le code Framer d’origine est compilé ; ses fichiers de conception éditables ne sont pas inclus.
+## Paiement et livraison
+
+Chaque boisson dispose de `/payment/<nom-de-la-boisson>`. **Aucun prestataire de paiement, service d’envoi ni formulaire n’est branché** : aucun débit ni commande réelle. À connecter avant toute mise en ligne commerciale.
